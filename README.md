@@ -1,5 +1,5 @@
 # temple-qing-officialStyle-3d
-3D model of Qing official style temple. Created with minimax m4
+3D model of Qing official style temple. Created with minimax-m4.
 
 # 伽蓝七殿 · 寺院建筑群三维模型
 
